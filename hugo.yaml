@@ -1,0 +1,65 @@
+baseURL: https://linllies.github.io/
+locale: en-us
+title: Yineng Lin
+theme: PaperMod
+enableRobotsTXT: true
+params:
+  env: production
+  description: Personal academic website of Yineng Lin.
+  defaultTheme: auto
+  disableThemeToggle: false
+  ShowReadingTime: true
+  ShowToc: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  mainSections: [blog]
+  author: Yineng Lin
+  fuseOpts:
+    isCaseSensitive: false
+    keys: [title, permalink, summary, content]
+outputs:
+  home: [HTML, RSS, JSON]
+menu:
+  main:
+    - name: Home
+      url: /
+      weight: 10
+    - name: Research
+      url: /research/
+      weight: 20
+    - name: Publications
+      url: /publications/
+      weight: 30
+    - name: Projects
+      url: /projects/
+      weight: 40
+    - name: Blog
+      url: /blog/
+      weight: 50
+    - name: Library
+      url: /library/
+      weight: 60
+    - name: Archive
+      url: /archives/
+      weight: 70
+    - name: CV
+      url: /cv/
+      weight: 80
+    - name: Search
+      url: /search/
+      weight: 90
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['\[', '\]'], ['$$', '$$']]
+          inline: [['\(', '\)']]
+
+caches:
+  images:
+    dir: :cacheDir/images

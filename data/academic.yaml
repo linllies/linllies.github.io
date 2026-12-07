@@ -1,0 +1,58 @@
+name: Yineng Lin
+name_zh: 林轶能
+role: Ph.D. Student · Peking University
+bio: I am interested in solar physics, space plasma physics, and computational approaches to understanding plasma phenomena. My current research focuses on solar flares and supra-arcade downflows (SADs).
+research:
+  - title: Solar Flares & SADs
+    summary: Observations of supra-arcade downflows and flare plasma dynamics.
+    image: "images/research/solar.jpg"
+    image_width: 1024
+    image_height: 576
+    image_kind: "Observation"
+    image_alt: "A bright eruption near the edge of the Sun in SDO’s 131 Å channel."
+    image_caption: "SDO/AIA 131 Å extreme-ultraviolet imagery from the 2017 September 10 X8.2 flare sequence."
+    image_credit: "NASA Scientific Visualization Studio (Tom Bridgman) and SDO/AIA"
+    image_source: "https://svs.gsfc.nasa.gov/4491/"
+    image_license: "Public domain (NASA SVS)"
+    image_license_url: "https://svs.gsfc.nasa.gov/help/"
+  - title: Plasma Dynamics
+    summary: Magnetic reconnection, plasma instabilities and magnetohydrodynamics.
+    image: "images/research/plasma.png"
+    image_width: 1200
+    image_height: 818
+    image_kind: "Numerical simulation"
+    image_alt: "Time sequence of simulated magnetic fields, current densities, and corresponding synthetic radiographs."
+    image_caption: "Kinetic particle-in-cell simulation of plasmoid-mediated reconnection and synthetic proton radiography."
+    image_credit: "Zhao et al., Communications Physics (2022), Fig. 4"
+    image_source: "https://www.nature.com/articles/s42005-022-01026-7/figures/4"
+    image_license: "CC BY 4.0"
+    image_license_url: "https://creativecommons.org/licenses/by/4.0/"
+  - title: Space Plasma Physics
+    summary: Particle energization and kinetic-scale structures in near-Earth space.
+    image: "images/research/mms.jpg"
+    image_width: 1024
+    image_height: 576
+    image_kind: "Measurement visualization"
+    image_alt: "Colored measurement vectors near the four MMS spacecraft in a rendered view of the magnetopause."
+    image_caption: "Three-dimensional visualization of in situ MMS measurements during magnetopause reconnection. Arrows encode measured quantities."
+    image_credit: "NASA Scientific Visualization Studio (Tom Bridgman) and MMS"
+    image_source: "https://svs.gsfc.nasa.gov/4460/"
+    image_license: "Public domain (NASA SVS)"
+    image_license_url: "https://svs.gsfc.nasa.gov/help/"
+  - title: AI for Science
+    summary: Computer vision and data-driven methods for scientific discovery.
+    image: "images/research/ai.png"
+    image_width: 1814
+    image_height: 356
+    image_kind: "Machine-learning result"
+    image_alt: "Two rows of solar images showing instrument degradation above and machine-learning-corrected images below."
+    image_caption: "SDO/AIA 304 Å images before and after machine-learning correction for instrument degradation."
+    image_credit: "Luiz Dos Santos / NASA GSFC"
+    image_source: "https://www.nasa.gov/missions/sdo/artificial-intelligence-helps-improve-nasas-eyes-on-the-sun/"
+    image_license: "NASA media usage guidelines"
+    image_license_url: "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+publication:
+  title: Electron Temperature Enhancement Events in the Terrestrial Magnetosheath
+  authors: Y. N. Lin et al.
+  journal: "Journal of Geophysical Research: Space Physics"
+  identifier: e2025JA034138
